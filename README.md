@@ -1,10 +1,16 @@
 # 2進数フラッシュ暗算
 
+[app_game.webm](https://github.com/user-attachments/assets/f3892022-fe2b-46df-a82f-7222e2bf4398)
+
 次々に表示される2進数を足し合わせ、合計を10進数で答える Android アプリです。正誤と回答速度を記録します。
 
 Kotlin と Jetpack Compose で作成しています。
 
 ## 遊び方
+
+|<img width="1280" height="2856" alt="app_top" src="https://github.com/user-attachments/assets/6a33601e-1b62-4800-a72c-38f417f90128" />|<img width="1280" height="2856" alt="app_result" src="https://github.com/user-attachments/assets/b74b3138-e146-483c-9250-2588a6a3aaf1" />|<img width="1280" height="2856" alt="app_custom" src="https://github.com/user-attachments/assets/377527fe-bc5f-4dd6-bb33-8a422c13b308" />|
+|:---|:---|:---|
+|メイン画面|結果|カスタム画面|
 
 1. 難易度を選ぶと、カウントダウンの後に出題が始まります
 2. 表示される2進数を足していきます
