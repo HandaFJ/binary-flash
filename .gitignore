@@ -1,0 +1,26 @@
+# ビルド成果物
+build/
+.gradle/
+.kotlin/
+.externalNativeBuild/
+.cxx/
+captures/
+*.apk
+*.aab
+
+# ローカル環境（SDKパスなど）
+local.properties
+
+# IDE
+.idea/
+*.iml
+
+# 署名鍵（公開しない）
+*.jks
+*.keystore
+keystore.properties
+
+# OS・ログ
+.DS_Store
+Thumbs.db
+*.log
